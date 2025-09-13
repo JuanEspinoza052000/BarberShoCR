@@ -1,0 +1,20 @@
+---
+const { title } = Astro.props;
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+---
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    
+  </head>
+  <body>
+   <Navbar />
+
+    <main>
+      <slot /> <!-- Aquí entra el contenido de la página -->
+    </main>
+    <Footer />
+   
+  </body>
+</html>
